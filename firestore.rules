@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function poll(pollId) {
+      return get(/databases/$(database)/documents/polls/$(pollId)).data;
+    }
+
+    // Poll descriptions and candidate materials are public. All election writes
+    // go through authenticated, App Check protected Cloud Functions.
+    match /polls/{pollId} {
+      allow read: if true;
+      allow create, update, delete: if false;
+
+      match /results/{optionId} {
+        allow read: if true;
+        allow write: if false;
+      }
+
+      // Anonymized encrypted ballots become downloadable after the poll closes.
+      match /ballots/{ballotId} {
+        allow read: if request.time >= poll(pollId).endsAt;
+        allow write: if false;
+      }
+
+      // Signed event leaves contain no voter identifiers or ballot choices.
+      match /auditEvents/{eventId} {
+        allow read: if true;
+        allow write: if false;
+      }
+
+      // Eligibility hashes, receipt lookups, and election keys are server only.
+      match /eligibility/{voterHash} { allow read, write: if false; }
+      match /receipts/{receiptHash} { allow read, write: if false; }
+      match /private/{privateDocument=**} { allow read, write: if false; }
+
+      // Legacy account-linked ballot documents are disabled.
+      match /votes/{voterId} { allow read, write: if false; }
+    }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}

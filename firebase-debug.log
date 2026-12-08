@@ -1,0 +1,654 @@
+[debug] [2026-12-08T15:51:44.972Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T15:51:44.974Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js login --no-localhost
+[debug] [2026-12-08T15:51:44.974Z] CLI Version:   15.38.1
+[debug] [2026-12-08T15:51:44.974Z] Platform:      win32
+[debug] [2026-12-08T15:51:44.974Z] Node Version:  v26.7.0
+[debug] [2026-12-08T15:51:44.974Z] Detected Agent: codex_cli
+[debug] [2026-12-08T15:51:44.974Z] Time:          Tue Dec 08 2026 21:21:44 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T15:51:44.975Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T15:51:44.987Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-12-08T15:51:45.130Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-12-08T15:51:45.130Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"dcd27c56-b28c-4421-90f0-fd365a3ba876"}
+[debug] [2026-12-08T15:51:45.701Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-12-08T15:53:43.228Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T15:53:43.230Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js login 4/0AUn6Hd-YvP7SjXmsZiOo42aY9d_sMqrAASGhBcNuBIPxSwLRDHk61ZDdnJsC3SrDglY8IA
+[debug] [2026-12-08T15:53:43.230Z] CLI Version:   15.38.1
+[debug] [2026-12-08T15:53:43.230Z] Platform:      win32
+[debug] [2026-12-08T15:53:43.230Z] Node Version:  v26.7.0
+[debug] [2026-12-08T15:53:43.230Z] Detected Agent: codex_cli
+[debug] [2026-12-08T15:53:43.230Z] Time:          Tue Dec 08 2026 21:23:43 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T15:53:43.231Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T15:53:43.241Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-12-08T15:53:43.384Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-12-08T15:53:43.384Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-12-08T15:53:43.648Z] <<< [apiv2][status] POST https://accounts.google.com/o/oauth2/token 200
+[debug] [2026-12-08T15:53:49.387Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T15:53:49.390Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js projects:list
+[debug] [2026-12-08T15:53:49.390Z] CLI Version:   15.38.1
+[debug] [2026-12-08T15:53:49.390Z] Platform:      win32
+[debug] [2026-12-08T15:53:49.390Z] Node Version:  v26.7.0
+[debug] [2026-12-08T15:53:49.390Z] Detected Agent: codex_cli
+[debug] [2026-12-08T15:53:49.391Z] Time:          Tue Dec 08 2026 21:23:49 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T15:53:49.391Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T15:53:49.402Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-12-08T15:53:49.547Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T15:53:49.547Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T15:53:49.549Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:53:49.550Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:53:49.550Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-08T15:53:50.210Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-12-08T15:53:50.210Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-12-08T15:53:50.415Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-08T15:54:16.531Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T15:54:16.533Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js hosting:sites:list --project voteing-94b23
+[debug] [2026-12-08T15:54:16.533Z] CLI Version:   15.38.1
+[debug] [2026-12-08T15:54:16.534Z] Platform:      win32
+[debug] [2026-12-08T15:54:16.534Z] Node Version:  v26.7.0
+[debug] [2026-12-08T15:54:16.534Z] Detected Agent: codex_cli
+[debug] [2026-12-08T15:54:16.534Z] Time:          Tue Dec 08 2026 21:24:16 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T15:54:16.534Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T15:54:16.713Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T15:54:16.713Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T15:54:16.713Z] [iam] checking project voteing-94b23 for permissions ["firebase.projects.get","firebasehosting.sites.get"]
+[debug] [2026-12-08T15:54:16.724Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:16.724Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:16.726Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T15:54:16.727Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T15:54:16.727Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.get"]}
+[debug] [2026-12-08T15:54:16.680Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T15:54:16.683Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js functions:list --project voteing-94b23
+[debug] [2026-12-08T15:54:16.683Z] CLI Version:   15.38.1
+[debug] [2026-12-08T15:54:16.684Z] Platform:      win32
+[debug] [2026-12-08T15:54:16.684Z] Node Version:  v26.7.0
+[debug] [2026-12-08T15:54:16.684Z] Detected Agent: codex_cli
+[debug] [2026-12-08T15:54:16.684Z] Time:          Tue Dec 08 2026 21:24:16 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T15:54:16.685Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T15:54:16.865Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T15:54:16.866Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T15:54:16.866Z] [iam] checking project voteing-94b23 for permissions ["cloudfunctions.functions.list","firebase.projects.get","run.services.list"]
+[debug] [2026-12-08T15:54:16.894Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:16.894Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:16.895Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T15:54:16.896Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T15:54:16.896Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["cloudfunctions.functions.list","firebase.projects.get","run.services.list"]}
+[debug] [2026-12-08T15:54:17.157Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T15:54:17.157Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.get"]}
+[debug] [2026-12-08T15:54:17.158Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:17.158Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:17.158Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firebasehosting.googleapis.com [none]
+[debug] [2026-12-08T15:54:17.158Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firebasehosting.googleapis.com  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T15:54:16.809Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T15:54:16.811Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js firestore:databases:list --project voteing-94b23
+[debug] [2026-12-08T15:54:16.811Z] CLI Version:   15.38.1
+[debug] [2026-12-08T15:54:16.811Z] Platform:      win32
+[debug] [2026-12-08T15:54:16.811Z] Node Version:  v26.7.0
+[debug] [2026-12-08T15:54:16.812Z] Detected Agent: codex_cli
+[debug] [2026-12-08T15:54:16.812Z] Time:          Tue Dec 08 2026 21:24:16 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T15:54:16.812Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T15:54:17.778Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T15:54:17.778Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T15:54:17.778Z] [iam] checking project voteing-94b23 for permissions ["datastore.databases.list","firebase.projects.get"]
+[debug] [2026-12-08T15:54:17.788Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:17.788Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:17.789Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T15:54:17.789Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T15:54:17.789Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.databases.list","firebase.projects.get"]}
+[debug] [2026-12-08T15:54:18.415Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T15:54:18.415Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["cloudfunctions.functions.list","firebase.projects.get","run.services.list"]}
+[debug] [2026-12-08T15:54:18.416Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:18.416Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:18.416Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v1/projects/voteing-94b23/locations/-/functions [none]
+[debug] [2026-12-08T15:54:18.767Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v1/projects/voteing-94b23/locations/-/functions 403
+[debug] [2026-12-08T15:54:18.768Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v1/projects/voteing-94b23/locations/-/functions {"error":{"code":403,"message":"Cloud Functions API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"service":"cloudfunctions.googleapis.com","containerInfo":"voteing-94b23","activationUrl":"https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=voteing-94b23","consumer":"projects/voteing-94b23","serviceTitle":"Cloud Functions API"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Functions API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=voteing-94b23"}]}]}}
+[debug] [2026-12-08T15:54:18.768Z] [functions] failed to list functions for voteing-94b23
+[debug] [2026-12-08T15:54:18.768Z] [functions] Request to https://cloudfunctions.googleapis.com/v1/projects/voteing-94b23/locations/-/functions had HTTP Error: 403, Cloud Functions API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-08T15:54:18.769Z] FirebaseError: Request to https://cloudfunctions.googleapis.com/v1/projects/voteing-94b23/locations/-/functions had HTTP Error: 403, Cloud Functions API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+    at responseToError (C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\apiv2.js:470:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: Failed to list functions for voteing-94b23
+[debug] [2026-12-08T15:54:18.944Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firebasehosting.googleapis.com 200
+[debug] [2026-12-08T15:54:18.945Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firebasehosting.googleapis.com [omitted]
+[debug] [2026-12-08T15:54:18.948Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:18.948Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:18.948Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites pageToken=&pageSize=10
+[debug] [2026-12-08T15:54:19.298Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T15:54:19.299Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.databases.list","firebase.projects.get"]}
+[debug] [2026-12-08T15:54:19.299Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:19.299Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T15:54:19.299Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases [none]
+[debug] [2026-12-08T15:54:19.565Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases 403
+[debug] [2026-12-08T15:54:19.565Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"error":{"code":403,"message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"serviceTitle":"Cloud Firestore API","service":"firestore.googleapis.com","consumer":"projects/voteing-94b23","containerInfo":"voteing-94b23","activationUrl":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"}]}]}}
+[error] 
+[error] Error: Request to https://firestore.googleapis.com/v1/projects/voteing-94b23/databases had HTTP Error: 403, Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-08T15:54:19.566Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 403,
+      "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+      "status": "PERMISSION_DENIED",
+      "details": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "SERVICE_DISABLED",
+          "domain": "googleapis.com",
+          "metadata": {
+            "serviceTitle": "Cloud Firestore API",
+            "service": "firestore.googleapis.com",
+            "consumer": "projects/voteing-94b23",
+            "containerInfo": "voteing-94b23",
+            "activationUrl": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"
+          }
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+          "locale": "en-US",
+          "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.Help",
+          "links": [
+            {
+              "description": "Google developers console API activation",
+              "url": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "statusCode": 403
+  }
+}
+[debug] [2026-12-08T15:54:21.636Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites 200
+[debug] [2026-12-08T16:08:56.563Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T16:08:56.565Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js firestore:locations --project voteing-94b23
+[debug] [2026-12-08T16:08:56.565Z] CLI Version:   15.38.1
+[debug] [2026-12-08T16:08:56.566Z] Platform:      win32
+[debug] [2026-12-08T16:08:56.566Z] Node Version:  v26.7.0
+[debug] [2026-12-08T16:08:56.566Z] Detected Agent: codex_cli
+[debug] [2026-12-08T16:08:56.566Z] Time:          Tue Dec 08 2026 21:38:56 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T16:08:56.566Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T16:08:57.420Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T16:08:57.420Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T16:08:57.420Z] [iam] checking project voteing-94b23 for permissions ["datastore.locations.list","firebase.projects.get"]
+[debug] [2026-12-08T16:08:57.430Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:08:57.431Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:08:57.431Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T16:08:57.432Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:08:57.432Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.locations.list","firebase.projects.get"]}
+[debug] [2026-12-08T16:08:58.969Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T16:08:58.969Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.locations.list","firebase.projects.get"]}
+[debug] [2026-12-08T16:08:58.970Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:08:58.970Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:08:58.970Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/locations [none]
+[debug] [2026-12-08T16:08:59.562Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/locations 403
+[debug] [2026-12-08T16:08:59.562Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/locations {"error":{"code":403,"message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"containerInfo":"voteing-94b23","consumer":"projects/voteing-94b23","activationUrl":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23","serviceTitle":"Cloud Firestore API","service":"firestore.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"}]}]}}
+[error] 
+[error] Error: Request to https://firestore.googleapis.com/v1/projects/voteing-94b23/locations had HTTP Error: 403, Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-08T16:08:59.564Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 403,
+      "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+      "status": "PERMISSION_DENIED",
+      "details": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "SERVICE_DISABLED",
+          "domain": "googleapis.com",
+          "metadata": {
+            "containerInfo": "voteing-94b23",
+            "consumer": "projects/voteing-94b23",
+            "activationUrl": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23",
+            "serviceTitle": "Cloud Firestore API",
+            "service": "firestore.googleapis.com"
+          }
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+          "locale": "en-US",
+          "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.Help",
+          "links": [
+            {
+              "description": "Google developers console API activation",
+              "url": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "statusCode": 403
+  }
+}
+[debug] [2026-12-08T16:09:13.898Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T16:09:13.900Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js firestore:databases:create (default) --location asia-south1 --edition standard --delete-protection ENABLED --project voteing-94b23
+[debug] [2026-12-08T16:09:13.900Z] CLI Version:   15.38.1
+[debug] [2026-12-08T16:09:13.900Z] Platform:      win32
+[debug] [2026-12-08T16:09:13.900Z] Node Version:  v26.7.0
+[debug] [2026-12-08T16:09:13.900Z] Detected Agent: codex_cli
+[debug] [2026-12-08T16:09:13.900Z] Time:          Tue Dec 08 2026 21:39:13 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T16:09:13.900Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T16:09:14.705Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T16:09:14.705Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T16:09:14.706Z] [iam] checking project voteing-94b23 for permissions ["datastore.databases.create","firebase.projects.get"]
+[debug] [2026-12-08T16:09:14.715Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:14.716Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:14.717Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T16:09:14.718Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:09:14.718Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-08T16:09:16.411Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T16:09:16.411Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-08T16:09:16.412Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:16.412Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:16.412Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases databaseId=%28default%29
+[debug] [2026-12-08T16:09:16.412Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"locationId":"asia-south1","type":"FIRESTORE_NATIVE","databaseEdition":"STANDARD","deleteProtectionState":"DELETE_PROTECTION_ENABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","firestoreDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED","mongodbCompatibleDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED"}
+[debug] [2026-12-08T16:09:16.823Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases 403
+[debug] [2026-12-08T16:09:16.823Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"error":{"code":403,"message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"activationUrl":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23","serviceTitle":"Cloud Firestore API","service":"firestore.googleapis.com","consumer":"projects/voteing-94b23","containerInfo":"voteing-94b23"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"}]}]}}
+[error] 
+[error] Error: Request to https://firestore.googleapis.com/v1/projects/voteing-94b23/databases?databaseId=%28default%29 had HTTP Error: 403, Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-08T16:09:16.824Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 403,
+      "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+      "status": "PERMISSION_DENIED",
+      "details": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "SERVICE_DISABLED",
+          "domain": "googleapis.com",
+          "metadata": {
+            "activationUrl": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23",
+            "serviceTitle": "Cloud Firestore API",
+            "service": "firestore.googleapis.com",
+            "consumer": "projects/voteing-94b23",
+            "containerInfo": "voteing-94b23"
+          }
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+          "locale": "en-US",
+          "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.Help",
+          "links": [
+            {
+              "description": "Google developers console API activation",
+              "url": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "statusCode": 403
+  }
+}
+[debug] [2026-12-08T16:09:28.556Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T16:09:28.558Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project voteing-94b23
+[debug] [2026-12-08T16:09:28.558Z] CLI Version:   15.38.1
+[debug] [2026-12-08T16:09:28.559Z] Platform:      win32
+[debug] [2026-12-08T16:09:28.559Z] Node Version:  v26.7.0
+[debug] [2026-12-08T16:09:28.559Z] Detected Agent: codex_cli
+[debug] [2026-12-08T16:09:28.559Z] Time:          Tue Dec 08 2026 21:39:28 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T16:09:28.559Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T16:09:29.763Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T16:09:29.763Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T16:09:29.763Z] [iam] checking project voteing-94b23 for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-12-08T16:09:29.773Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:29.773Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:29.774Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T16:09:29.774Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:09:29.775Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-12-08T16:09:31.377Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T16:09:31.377Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'voteing-94b23'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-08T16:09:31.379Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:31.379Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:31.379Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com [none]
+[debug] [2026-12-08T16:09:31.379Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:09:33.212Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com 200
+[debug] [2026-12-08T16:09:33.212Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com [omitted]
+[warn] !  firestore: missing required API firestore.googleapis.com. Enabling now... 
+[debug] [2026-12-08T16:09:33.212Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:33.212Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:33.212Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com:enable [none]
+[debug] [2026-12-08T16:09:33.212Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com:enable  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:09:35.115Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com:enable 200
+[debug] [2026-12-08T16:09:35.115Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/voteing-94b23/services/firestore.googleapis.com:enable [omitted]
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-08T16:09:45.126Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:45.126Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:45.126Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default) [none]
+[debug] [2026-12-08T16:09:46.503Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default) 404
+[debug] [2026-12-08T16:09:46.503Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default) {"error":{"code":404,"message":"Project 'voteing-94b23' or database '(default)' does not exist.","status":"NOT_FOUND"}}
+[info] i  firestore: Creating the new Firestore database (default)... 
+[debug] [2026-12-08T16:09:46.504Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:46.504Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:09:46.504Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases databaseId=%28default%29
+[debug] [2026-12-08T16:09:46.504Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"locationId":"nam5","type":"FIRESTORE_NATIVE","databaseEdition":"STANDARD","deleteProtectionState":"DELETE_PROTECTION_DISABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED"}
+[debug] [2026-12-08T16:09:46.577Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases 403
+[debug] [2026-12-08T16:09:46.577Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"error":{"code":403,"message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"activationUrl":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23","serviceTitle":"Cloud Firestore API","service":"firestore.googleapis.com","consumer":"projects/voteing-94b23","containerInfo":"voteing-94b23"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"}]}]}}
+[error] 
+[error] Error: Request to https://firestore.googleapis.com/v1/projects/voteing-94b23/databases?databaseId=%28default%29 had HTTP Error: 403, Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-08T16:09:46.578Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 403,
+      "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+      "status": "PERMISSION_DENIED",
+      "details": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "SERVICE_DISABLED",
+          "domain": "googleapis.com",
+          "metadata": {
+            "activationUrl": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23",
+            "serviceTitle": "Cloud Firestore API",
+            "service": "firestore.googleapis.com",
+            "consumer": "projects/voteing-94b23",
+            "containerInfo": "voteing-94b23"
+          }
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+          "locale": "en-US",
+          "message": "Cloud Firestore API has not been used in project voteing-94b23 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.Help",
+          "links": [
+            {
+              "description": "Google developers console API activation",
+              "url": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=voteing-94b23"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "statusCode": 403
+  }
+}
+[debug] [2026-12-08T16:09:59.335Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T16:09:59.338Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js firestore:databases:create (default) --location asia-south1 --edition standard --delete-protection ENABLED --project voteing-94b23
+[debug] [2026-12-08T16:09:59.338Z] CLI Version:   15.38.1
+[debug] [2026-12-08T16:09:59.338Z] Platform:      win32
+[debug] [2026-12-08T16:09:59.338Z] Node Version:  v26.7.0
+[debug] [2026-12-08T16:09:59.338Z] Detected Agent: codex_cli
+[debug] [2026-12-08T16:09:59.338Z] Time:          Tue Dec 08 2026 21:39:59 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T16:09:59.338Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T16:10:00.238Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T16:10:00.239Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T16:10:00.239Z] [iam] checking project voteing-94b23 for permissions ["datastore.databases.create","firebase.projects.get"]
+[debug] [2026-12-08T16:10:00.249Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:10:00.249Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:10:00.250Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T16:10:00.251Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:10:00.251Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-08T16:10:01.836Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T16:10:01.836Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-08T16:10:01.836Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:10:01.836Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:10:01.836Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases databaseId=%28default%29
+[debug] [2026-12-08T16:10:01.837Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"locationId":"asia-south1","type":"FIRESTORE_NATIVE","databaseEdition":"STANDARD","deleteProtectionState":"DELETE_PROTECTION_ENABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","firestoreDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED","mongodbCompatibleDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED"}
+[debug] [2026-12-08T16:10:11.304Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases 200
+[debug] [2026-12-08T16:10:11.304Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/voteing-94b23/databases {"name":"projects/voteing-94b23/databases/(default)/operations/rx519fgHUpBERKU8VUoTShAqMWh0dW9zLWFpc2ELIgUQApm9xaAQBtjg1-MIDAovGg","metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.CreateDatabaseMetadata"},"done":true,"response":{"@type":"type.googleapis.com/google.firestore.admin.v1.Database","name":"projects/voteing-94b23/databases/(default)","uid":"4a134a55-3ca5-4444-9052-07f8f5751eaf","createTime":"2026-12-08T16:10:11.590308Z","updateTime":"2026-12-08T16:10:11.590308Z","locationId":"asia-south1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-08T16:10:11.590308Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"j","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_ENABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IKuuxp2ZxJgDMKSBxp2ZxJgD"}}
+[debug] [2026-12-08T16:10:11.305Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:10:11.305Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:10:11.305Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default)/operations/rx519fgHUpBERKU8VUoTShAqMWh0dW9zLWFpc2ELIgUQApm9xaAQBtjg1-MIDAovGg [none]
+[debug] [2026-12-08T16:10:11.577Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default)/operations/rx519fgHUpBERKU8VUoTShAqMWh0dW9zLWFpc2ELIgUQApm9xaAQBtjg1-MIDAovGg 200
+[debug] [2026-12-08T16:11:08.989Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T16:11:08.991Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project voteing-94b23
+[debug] [2026-12-08T16:11:08.991Z] CLI Version:   15.38.1
+[debug] [2026-12-08T16:11:08.991Z] Platform:      win32
+[debug] [2026-12-08T16:11:08.991Z] Node Version:  v26.7.0
+[debug] [2026-12-08T16:11:08.992Z] Detected Agent: codex_cli
+[debug] [2026-12-08T16:11:08.992Z] Time:          Tue Dec 08 2026 21:41:08 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T16:11:08.992Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T16:11:10.191Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T16:11:10.191Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T16:11:10.191Z] [iam] checking project voteing-94b23 for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-12-08T16:11:10.201Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:10.201Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:10.202Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T16:11:10.202Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:11:10.202Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-12-08T16:11:11.749Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T16:11:11.749Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'voteing-94b23'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-08T16:11:11.751Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:11.751Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:11.752Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default) [none]
+[debug] [2026-12-08T16:11:12.075Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default) 200
+[debug] [2026-12-08T16:11:12.075Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/voteing-94b23/databases/(default) {"name":"projects/voteing-94b23/databases/(default)","uid":"4a134a55-3ca5-4444-9052-07f8f5751eaf","createTime":"2026-12-08T16:10:11.590308Z","updateTime":"2026-12-08T16:10:11.590308Z","locationId":"asia-south1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-08T16:10:11.590308Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"j","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_ENABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"ILb7w7qZxJgDML31iaCZxJgD"}
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-12-08T16:11:12.077Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:12.077Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:12.077Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23:test [none]
+[debug] [2026-12-08T16:11:12.077Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23:test [omitted]
+[debug] [2026-12-08T16:11:12.460Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23:test 200
+[debug] [2026-12-08T16:11:12.460Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23:test {}
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-12-08T16:11:12.460Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:12.460Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:12.460Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases pageSize=10&pageToken=
+[debug] [2026-12-08T16:11:13.760Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases 200
+[debug] [2026-12-08T16:11:13.760Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases {}
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-12-08T16:11:13.761Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:13.761Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:13.761Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/rulesets [none]
+[debug] [2026-12-08T16:11:13.761Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/rulesets [omitted]
+[debug] [2026-12-08T16:11:14.320Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/rulesets 200
+[debug] [2026-12-08T16:11:14.321Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/rulesets {"name":"projects/voteing-94b23/rulesets/299f4ca2-3d08-44be-8cc6-58a39913562b","source":{"files":[{"content":"rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    function poll(pollId) {\n      return get(/databases/$(database)/documents/polls/$(pollId)).data;\n    }\n\n    // Poll descriptions and candidate materials are public. All election writes\n    // go through authenticated, App Check protected Cloud Functions.\n    match /polls/{pollId} {\n      allow read: if true;\n      allow create, update, delete: if false;\n\n      match /results/{optionId} {\n        allow read: if true;\n        allow write: if false;\n      }\n\n      // Anonymized encrypted ballots become downloadable after the poll closes.\n      match /ballots/{ballotId} {\n        allow read: if request.time >= poll(pollId).endsAt;\n        allow write: if false;\n      }\n\n      // Signed event leaves contain no voter identifiers or ballot choices.\n      match /auditEvents/{eventId} {\n        allow read: if true;\n        allow write: if false;\n      }\n\n      // Eligibility hashes, receipt lookups, and election keys are server only.\n      match /eligibility/{voterHash} { allow read, write: if false; }\n      match /receipts/{receiptHash} { allow read, write: if false; }\n      match /private/{privateDocument=**} { allow read, write: if false; }\n\n      // Legacy account-linked ballot documents are disabled.\n      match /votes/{voterId} { allow read, write: if false; }\n    }\n\n    match /{document=**} { allow read, write: if false; }\n  }\n}\n","name":"firestore.rules"}]},"createTime":"2026-12-08T16:11:14.497265Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-12-08T16:11:14.321Z] [rules] created ruleset projects/voteing-94b23/rulesets/299f4ca2-3d08-44be-8cc6-58a39913562b
+[debug] [2026-12-08T16:11:14.321Z] [rules] releasing cloud.firestore with ruleset projects/voteing-94b23/rulesets/299f4ca2-3d08-44be-8cc6-58a39913562b
+[debug] [2026-12-08T16:11:14.321Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:14.321Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:14.321Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases/cloud.firestore [none]
+[debug] [2026-12-08T16:11:14.322Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases/cloud.firestore {"release":{"name":"projects/voteing-94b23/releases/cloud.firestore","rulesetName":"projects/voteing-94b23/rulesets/299f4ca2-3d08-44be-8cc6-58a39913562b"}}
+[debug] [2026-12-08T16:11:15.621Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases/cloud.firestore 404
+[debug] [2026-12-08T16:11:15.621Z] <<< [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases/cloud.firestore {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2026-12-08T16:11:15.622Z] [rules] ruleset update failed, attempting to create instead
+[debug] [2026-12-08T16:11:15.622Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:15.622Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:11:15.622Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases [none]
+[debug] [2026-12-08T16:11:15.622Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases {"name":"projects/voteing-94b23/releases/cloud.firestore","rulesetName":"projects/voteing-94b23/rulesets/299f4ca2-3d08-44be-8cc6-58a39913562b"}
+[debug] [2026-12-08T16:11:17.001Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/voteing-94b23/releases 200
+[debug] [2026-12-08T16:23:38.888Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T16:23:38.892Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\KEBIN PETER T\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --project voteing-94b23
+[debug] [2026-12-08T16:23:38.893Z] CLI Version:   15.38.1
+[debug] [2026-12-08T16:23:38.893Z] Platform:      win32
+[debug] [2026-12-08T16:23:38.893Z] Node Version:  v26.7.0
+[debug] [2026-12-08T16:23:38.893Z] Detected Agent: codex_cli
+[debug] [2026-12-08T16:23:38.895Z] Time:          Tue Dec 08 2026 21:53:38 GMT+0530 (India Standard Time)
+[debug] [2026-12-08T16:23:38.896Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T16:23:41.778Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T16:23:41.778Z] > authorizing via signed-in user (kebinstudy01@gmail.com)
+[debug] [2026-12-08T16:23:41.779Z] [iam] checking project voteing-94b23 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-08T16:23:41.799Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:41.799Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:41.800Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions [none]
+[debug] [2026-12-08T16:23:41.801Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions  x-goog-user-project=voteing-94b23
+[debug] [2026-12-08T16:23:41.802Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-08T16:23:43.438Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions 200
+[debug] [2026-12-08T16:23:43.438Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/voteing-94b23:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-08T16:23:43.440Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:43.441Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:43.442Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/voteing-94b23 [none]
+[debug] [2026-12-08T16:23:43.863Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/voteing-94b23 200
+[debug] [2026-12-08T16:23:43.863Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/voteing-94b23 {"projectId":"voteing-94b23","projectNumber":"178898510093","displayName":"voteing","name":"projects/voteing-94b23","resources":{"hostingSite":"voteing-94b23"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_b0f1fe0c-7705-44a8-acdf-79a4287c8cbb"}
+[info] 
+[info] === Deploying to 'voteing-94b23'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-12-08T16:23:43.872Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:43.873Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:43.873Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23 [none]
+[debug] [2026-12-08T16:23:46.199Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23 200
+[debug] [2026-12-08T16:23:46.199Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23 {"name":"projects/voteing-94b23/sites/voteing-94b23","defaultUrl":"https://voteing-94b23.web.app","appId":"1:178898510093:web:ca8d5c7cdd604e5349d044","type":"DEFAULT_SITE"}
+[debug] [2026-12-08T16:23:46.201Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:46.201Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:46.201Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions [none]
+[debug] [2026-12-08T16:23:46.201Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-12-08T16:23:51.868Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions 200
+[debug] [2026-12-08T16:23:51.868Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions {"name":"projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[voteing-94b23]: beginning deploy... 
+[info] i  hosting[voteing-94b23]: found 9 files in . 
+[debug] [2026-12-08T16:23:51.890Z] [hosting] uploading with 200 concurrency
+[debug] [2026-12-08T16:23:51.892Z] [hosting] hash cache [] not populated
+[debug] [2026-12-08T16:23:51.914Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:51.914Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:51.919Z] [hosting] hash cache [] stored for 9 files
+[debug] [2026-12-08T16:23:51.919Z] [hosting][hash queue][FINAL] {"max":14,"min":9,"avg":11.222222222222221,"active":0,"complete":9,"success":9,"errored":0,"retried":0,"total":9,"elapsed":24}
+[debug] [2026-12-08T16:23:51.921Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d:populateFiles [none]
+[debug] [2026-12-08T16:23:51.921Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d:populateFiles {"files":{"/package.json":"7a0b55885e7fe31d508c000037ef52839b182c11c59ec6f2690cf5d073ae7d4d","/index.html":"db6a2330b446814c9f0161b8ab2f83cdf8f5c3ee53e73b7143013120c3fc2775","/firebase-config.js":"3267d8547c8cb74867b8fdf5d6ba55f4a4789a22af2111b497b0a9c1841c449d","/vendor/CLOUDFLARE-BLINDRSA-LICENSE.txt":"8e0a6ecd7328132761561f06dccdf3ac7ad8c57468a679c01996ee54160970c1","/package-lock.json":"7c8207c1278d4911ed6489cfca5c0c6018acc984448934c5d6c95fc5067d37a0","/vendor/SJCL-LICENSE.txt":"6e5ad010455a49ae4155bcebbe2bf1b2c16c07dbfad992713f3c68b18a7c16dd","/styles.css":"c2b6e8b3d0c2cdb1fc723401dd1a63789448da7a1bcdab6e6192113b221a1d92","/app.js":"4d951e31dd2db7054e1e6877bf77a6fc97709f7b40ac7fed5bb1af64c011390a","/vendor/blindrsa-browser.js":"92ce66704302e34a1024c27bd33ff79ea8a1930ae720f180883c6e30091f7a07"}}
+[info] i  hosting: adding files to version [0/9] (0%) 
+[debug] [2026-12-08T16:23:54.300Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d:populateFiles 200
+[debug] [2026-12-08T16:23:54.301Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d:populateFiles {"uploadRequiredHashes":["db6a2330b446814c9f0161b8ab2f83cdf8f5c3ee53e73b7143013120c3fc2775","7c8207c1278d4911ed6489cfca5c0c6018acc984448934c5d6c95fc5067d37a0","3267d8547c8cb74867b8fdf5d6ba55f4a4789a22af2111b497b0a9c1841c449d","6e5ad010455a49ae4155bcebbe2bf1b2c16c07dbfad992713f3c68b18a7c16dd","7a0b55885e7fe31d508c000037ef52839b182c11c59ec6f2690cf5d073ae7d4d","c2b6e8b3d0c2cdb1fc723401dd1a63789448da7a1bcdab6e6192113b221a1d92","4d951e31dd2db7054e1e6877bf77a6fc97709f7b40ac7fed5bb1af64c011390a","8e0a6ecd7328132761561f06dccdf3ac7ad8c57468a679c01996ee54160970c1","92ce66704302e34a1024c27bd33ff79ea8a1930ae720f180883c6e30091f7a07"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files"}
+[debug] [2026-12-08T16:23:54.302Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.302Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.303Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.303Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.303Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.304Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.305Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.305Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.306Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.306Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.307Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.307Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.308Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.308Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.309Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.310Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.312Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.312Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:54.313Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/db6a2330b446814c9f0161b8ab2f83cdf8f5c3ee53e73b7143013120c3fc2775 [none]
+[debug] [2026-12-08T16:23:54.313Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/db6a2330b446814c9f0161b8ab2f83cdf8f5c3ee53e73b7143013120c3fc2775 [stream]
+[debug] [2026-12-08T16:23:54.316Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7c8207c1278d4911ed6489cfca5c0c6018acc984448934c5d6c95fc5067d37a0 [none]
+[debug] [2026-12-08T16:23:54.317Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7c8207c1278d4911ed6489cfca5c0c6018acc984448934c5d6c95fc5067d37a0 [stream]
+[debug] [2026-12-08T16:23:54.319Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/3267d8547c8cb74867b8fdf5d6ba55f4a4789a22af2111b497b0a9c1841c449d [none]
+[debug] [2026-12-08T16:23:54.320Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/3267d8547c8cb74867b8fdf5d6ba55f4a4789a22af2111b497b0a9c1841c449d [stream]
+[debug] [2026-12-08T16:23:54.324Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/6e5ad010455a49ae4155bcebbe2bf1b2c16c07dbfad992713f3c68b18a7c16dd [none]
+[debug] [2026-12-08T16:23:54.325Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/6e5ad010455a49ae4155bcebbe2bf1b2c16c07dbfad992713f3c68b18a7c16dd [stream]
+[debug] [2026-12-08T16:23:54.327Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7a0b55885e7fe31d508c000037ef52839b182c11c59ec6f2690cf5d073ae7d4d [none]
+[debug] [2026-12-08T16:23:54.328Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7a0b55885e7fe31d508c000037ef52839b182c11c59ec6f2690cf5d073ae7d4d [stream]
+[debug] [2026-12-08T16:23:54.342Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/c2b6e8b3d0c2cdb1fc723401dd1a63789448da7a1bcdab6e6192113b221a1d92 [none]
+[debug] [2026-12-08T16:23:54.352Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/c2b6e8b3d0c2cdb1fc723401dd1a63789448da7a1bcdab6e6192113b221a1d92 [stream]
+[debug] [2026-12-08T16:23:54.362Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/4d951e31dd2db7054e1e6877bf77a6fc97709f7b40ac7fed5bb1af64c011390a [none]
+[debug] [2026-12-08T16:23:54.363Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/4d951e31dd2db7054e1e6877bf77a6fc97709f7b40ac7fed5bb1af64c011390a [stream]
+[debug] [2026-12-08T16:23:54.372Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/8e0a6ecd7328132761561f06dccdf3ac7ad8c57468a679c01996ee54160970c1 [none]
+[debug] [2026-12-08T16:23:54.372Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/8e0a6ecd7328132761561f06dccdf3ac7ad8c57468a679c01996ee54160970c1 [stream]
+[debug] [2026-12-08T16:23:54.373Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/92ce66704302e34a1024c27bd33ff79ea8a1930ae720f180883c6e30091f7a07 [none]
+[debug] [2026-12-08T16:23:54.374Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/92ce66704302e34a1024c27bd33ff79ea8a1930ae720f180883c6e30091f7a07 [stream]
+[debug] [2026-12-08T16:23:54.405Z] [hosting][populate queue][FINAL] {"max":2398,"min":2398,"avg":2398,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":2491}
+[debug] [2026-12-08T16:23:54.405Z] [hosting] uploads queued: 9
+[debug] [2026-12-08T16:23:55.803Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/6e5ad010455a49ae4155bcebbe2bf1b2c16c07dbfad992713f3c68b18a7c16dd 200
+[debug] [2026-12-08T16:23:55.803Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/6e5ad010455a49ae4155bcebbe2bf1b2c16c07dbfad992713f3c68b18a7c16dd [stream]
+[info] i  hosting: uploading new files [1/9] (11%) 
+[debug] [2026-12-08T16:23:56.000Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/db6a2330b446814c9f0161b8ab2f83cdf8f5c3ee53e73b7143013120c3fc2775 200
+[debug] [2026-12-08T16:23:56.000Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/db6a2330b446814c9f0161b8ab2f83cdf8f5c3ee53e73b7143013120c3fc2775 [stream]
+[debug] [2026-12-08T16:23:56.062Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/8e0a6ecd7328132761561f06dccdf3ac7ad8c57468a679c01996ee54160970c1 200
+[debug] [2026-12-08T16:23:56.063Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/8e0a6ecd7328132761561f06dccdf3ac7ad8c57468a679c01996ee54160970c1 [stream]
+[debug] [2026-12-08T16:23:56.078Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/92ce66704302e34a1024c27bd33ff79ea8a1930ae720f180883c6e30091f7a07 200
+[debug] [2026-12-08T16:23:56.078Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/92ce66704302e34a1024c27bd33ff79ea8a1930ae720f180883c6e30091f7a07 [stream]
+[debug] [2026-12-08T16:23:56.103Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/4d951e31dd2db7054e1e6877bf77a6fc97709f7b40ac7fed5bb1af64c011390a 200
+[debug] [2026-12-08T16:23:56.104Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/4d951e31dd2db7054e1e6877bf77a6fc97709f7b40ac7fed5bb1af64c011390a [stream]
+[debug] [2026-12-08T16:23:56.137Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7c8207c1278d4911ed6489cfca5c0c6018acc984448934c5d6c95fc5067d37a0 200
+[debug] [2026-12-08T16:23:56.137Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7c8207c1278d4911ed6489cfca5c0c6018acc984448934c5d6c95fc5067d37a0 [stream]
+[debug] [2026-12-08T16:23:56.138Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/c2b6e8b3d0c2cdb1fc723401dd1a63789448da7a1bcdab6e6192113b221a1d92 200
+[debug] [2026-12-08T16:23:56.138Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/c2b6e8b3d0c2cdb1fc723401dd1a63789448da7a1bcdab6e6192113b221a1d92 [stream]
+[debug] [2026-12-08T16:23:56.169Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/3267d8547c8cb74867b8fdf5d6ba55f4a4789a22af2111b497b0a9c1841c449d 200
+[debug] [2026-12-08T16:23:56.169Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/3267d8547c8cb74867b8fdf5d6ba55f4a4789a22af2111b497b0a9c1841c449d [stream]
+[debug] [2026-12-08T16:23:56.499Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7a0b55885e7fe31d508c000037ef52839b182c11c59ec6f2690cf5d073ae7d4d 200
+[debug] [2026-12-08T16:23:56.500Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/voteing-94b23/versions/6f492e140a3c029d/files/7a0b55885e7fe31d508c000037ef52839b182c11c59ec6f2690cf5d073ae7d4d [stream]
+[debug] [2026-12-08T16:23:56.500Z] [hosting][upload queue][FINAL] {"max":2195,"min":1499,"avg":1805,"active":0,"complete":9,"success":9,"errored":0,"retried":0,"total":9,"elapsed":2199}
+[info] i  hosting: upload complete 
+[info] +  hosting[voteing-94b23]: file upload complete 
+[debug] [2026-12-08T16:23:56.500Z] [hosting] deploy completed after 4626ms
+[debug] [2026-12-08T16:23:56.500Z] [
+  {
+    "config": {
+      "public": ".",
+      "ignore": [
+        "firebase.json",
+        "firestore.rules",
+        "README.md",
+        "design-system/**",
+        "functions/**",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            }
+          ]
+        }
+      ],
+      "site": "voteing-94b23"
+    },
+    "version": "projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d"
+  }
+]
+[info] i  hosting[voteing-94b23]: finalizing version... 
+[debug] [2026-12-08T16:23:56.502Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:56.502Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:56.503Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d updateMask=status%2Cconfig
+[debug] [2026-12-08T16:23:56.503Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d {"status":"FINALIZED","config":{"headers":[{"glob":"**","headers":{"X-Content-Type-Options":"nosniff","Referrer-Policy":"strict-origin-when-cross-origin","X-Frame-Options":"SAMEORIGIN"}}]}}
+[debug] [2026-12-08T16:23:59.789Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d 200
+[debug] [2026-12-08T16:23:59.790Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d {"name":"projects/voteing-94b23/sites/voteing-94b23/versions/6f492e140a3c029d","status":"FINALIZED","config":{"headers":[{"headers":{"X-Content-Type-Options":"nosniff","Referrer-Policy":"strict-origin-when-cross-origin","X-Frame-Options":"SAMEORIGIN"},"glob":"**"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-08T16:23:48.127429Z","createUser":{"email":"kebinstudy01@gmail.com"},"finalizeTime":"2026-12-08T16:23:59.590577Z","finalizeUser":{"email":"kebinstudy01@gmail.com"}}
+[debug] [2026-12-08T16:23:59.790Z] [hosting] finalized version for voteing-94b23:[object Object]
+[info] +  hosting[voteing-94b23]: version finalized 
+[info] i  hosting[voteing-94b23]: releasing new version... 
+[debug] [2026-12-08T16:23:59.790Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:59.790Z] Checked if tokens are valid: true, expires at: 1796748822648
+[debug] [2026-12-08T16:23:59.790Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/channels/live/releases versionName=projects%2Fvoteing-94b23%2Fsites%2Fvoteing-94b23%2Fversions%2F6f492e140a3c029d
+[debug] [2026-12-08T16:23:59.790Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/channels/live/releases {}
+[debug] [2026-12-08T16:24:02.548Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/voteing-94b23/sites/voteing-94b23/channels/live/releases 200

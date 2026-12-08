@@ -1,0 +1,19 @@
+{
+  "name": "civicsecure-static-client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:crypto": "esbuild node_modules/@cloudflare/blindrsa-ts/lib/src/index.js --bundle --format=esm --platform=browser --outfile=vendor/blindrsa-browser.js",
+    "build:firebase-config": "node scripts/build-firebase-config.mjs",
+    "deploy:hosting": "npm run build:firebase-config && npx --yes firebase-tools deploy --only hosting --project voteing-94b23"
+  },
+  "dependencies": {
+    "@cloudflare/blindrsa-ts": "0.4.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "overrides": {
+    "sjcl": "1.0.9"
+  }
+}

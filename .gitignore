@@ -1,0 +1,20 @@
+# Local environment and generated browser Firebase config
+.env
+.env.*
+!.env.example
+firebase-config.js
+
+# Firebase CLI state and logs
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+# Dependencies and server-side election keys
+node_modules/
+functions/secrets/
+functions/.env
+functions/.env.*
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
